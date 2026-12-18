@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hamyon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <a class="logo" href="#umumiy">Hamyon</a>
+
+      <nav aria-label="Asosiy menyu">
+        <a href="#umumiy">Umumiy</a>
+        <a href="#xarajatlar">Xarajatlar</a>
+        <a href="#byujet">Byujet</a>
+        <a href="#maqsad">Maqsad</a>
+      </nav>
+
+      <button type="button">Xarajat qo'shish</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Umumiy bo'lim -->
+    <section id="umumiy" class="columns" aria-label="Umumiy">
+      <div class="column">
+        <article class="panel">
+          <div class="row">
+            <h2>Hisob ma'lumotlari</h2>
+            <span class="badge">Aktiv</span>
+          </div>
+
+          <p class="amount">11 700 000 so'm</p>
+          <p class="muted">Oylik kirim va xarajatlar farqi</p>
+
+          <div class="columns">
+            <div class="card">Oylik kirim<br><strong>8 200 000</strong></div>
+            <div class="card">Oylik xarajat<br><strong>5 500 000</strong></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="row">
+            <h2>Oylik byujet</h2>
+            <span class="badge">85% sarflangan</span>
+          </div>
+
+          <p class="amount">6 500 000 so'm</p>
+          <p class="muted">Oylik limit · Sarflangan: 5 500 000 so'm</p>
+
+          <ul class="transactions">
+            <li>Ta'lim <strong class="green">1 200 000</strong></li>
+            <li>Transport <strong class="green">850 000</strong></li>
+            <li>Oziq-ovqat <strong class="green">1 100 000</strong></li>
+            <li>Savdo <strong class="green">2 350 000</strong></li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="panel column">
+        <h2>Kartaga kiritilgan va chiqarilgan mablag'</h2>
+        <p class="muted">Kartaga kiritilgan va chiqarilgan so'nggi operatsiyalar</p>
+
+        <div class="card">
+          <div class="row">
+            <div>
+              <h3>Kartaga kiritilgan</h3>
+              <small>Jami 5 800 000 so'm</small>
+            </div>
+            <span class="badge">+10 800 000</span>
+          </div>
+
+          <ul class="transactions">
+            <li>Ish haqqi <strong class="green">+10 000 000</strong></li>
+            <li>Komissiya qaytarildi <strong class="green">+500 000</strong></li>
+            <li>Do'stdan o'tkazma <strong class="green">+300 000</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <div>
+              <h3>Kartadan chiqarilgan</h3>
+              <small>Jami 5 500 000 so'm</small>
+            </div>
+            <span class="badge red">-5 500 000</span>
+          </div>
+
+          <ul class="transactions">
+            <li>Ta'lim <strong class="red">-1 200 000</strong></li>
+            <li>Transport <strong class="red">-850 000</strong></li>
+            <li>Oziq-ovqat <strong class="red">-1 100 000</strong></li>
+            <li>Savdo <strong class="red">-2 350 000</strong></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Xarajatlar bo'limi -->
+    <section id="xarajatlar" class="panel">
+      <h2>Harajatlar</h2>
+
+      <div class="card">
+        <div class="row">
+          <div>
+            <h3>Kartadan chiqarilgan</h3>
+            <small>Jami 5 500 000 so'm</small>
+          </div>
+          <span class="badge red">-5 500 000</span>
+        </div>
+
+        <ul class="transactions">
+          <li>Ta'lim <strong class="red">-1 200 000</strong></li>
+          <li>Transport <strong class="red">-850 000</strong></li>
+          <li>Oziq-ovqat <strong class="red">-1 100 000</strong></li>
+          <li>Savdo <strong class="red">-2 350 000</strong></li>
+          <li>Go’sht:3 kg <strong class="red">-300 000</strong></li>
+          <li>Andalus 1 dona <strong class="red">-100 000</strong></li>
+          <li>Olma:5 kg <strong class="red">-50 000</strong></li>
+          <li>Un: 1halta <strong class="red">-300 000</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Byujet bo'limi -->
+    <section id="byujet" class="panel">
+      <div class="row">
+        <div>
+          <h2>Byujet</h2>
+          <p class="muted">Oylik xarajatlaringizni rejalashtiring va limitlarni kuzating.</p>
+        </div>
+        <button class="light" type="button">Limitlarni tahrirlash</button>
+      </div>
+
+      <div class="columns">
+        <article class="card">
+          <div class="row">
+            <h3>Oylik byujet</h3>
+            <span class="badge">Joriy oy</span>
+          </div>
+          <small>Oylik limit</small>
+          <p class="amount">6 500 000 so'm</p>
+          <p>Sarflangan ulush: <strong class="green">85%</strong></p>
+          <progress value="85" max="100" aria-label="Sarflangan ulush">85%</progress>
+          <p>Jami sarflangan: <strong>5 500 000 so'm</strong></p>
+          <p class="balance">Qolgan mablag': <strong>1 000 000 so'm</strong></p>
+          <small>Xarajatlar limit doirasida. Savdo kategoriyasida limitning 94% qismi sarflangan.</small>
+        </article>
+
+        <div class="column">
+          <h3>Kategoriyalar bo'yicha</h3>
+          <small>4 kategoriya · Rejalashtirilgan limitlar</small>
+
+          <div class="columns">
+            <article class="card">
+              <div class="row"><h3>Ta'lim</h3><strong class="green">80%</strong></div>
+              <p>Sarflangan: <strong>1 200 000</strong></p>
+              <p>Qolgan: <strong>300 000</strong></p>
+              <small>Limit: 1 500 000 so'm</small>
+              <progress value="80" max="100" aria-label="Ta’lim limiti">80%</progress>
+            </article>
+
+            <article class="card">
+              <div class="row"><h3>Transport</h3><strong class="green">85%</strong></div>
+              <p>Sarflangan: <strong>850 000</strong></p>
+              <p>Qolgan: <strong>150 000</strong></p>
+              <small>Limit: 1 000 000 so'm</small>
+              <progress value="85" max="100" aria-label="Transport limiti">85%</progress>
+            </article>
+          </div>
+
+          <div class="columns">
+            <article class="card">
+              <div class="row"><h3>Oziq-ovqat</h3><strong class="green">73%</strong></div>
+              <p>Sarflangan: <strong>1 100 000</strong></p>
+              <p>Qolgan: <strong>400 000</strong></p>
+              <small>Limit: 1 500 000 so'm</small>
+              <progress value="73" max="100" aria-label="Oziq-ovqat limiti">73%</progress>
+            </article>
+
+            <article class="card">
+              <div class="row"><h3>Savdo</h3><strong class="green">94%</strong></div>
+              <p>Sarflangan: <strong>2 350 000</strong></p>
+              <p>Qolgan: <strong>150 000</strong></p>
+              <small>Limit: 2 500 000 so'm</small>
+              <progress value="94" max="100" aria-label="Savdo limiti">94%</progress>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Maqsadlar bo'limi -->
+    <section id="maqsad" class="panel">
+      <div class="row">
+        <div>
+          <h2>Maqsadlar</h2>
+          <small>Namunaviy maqsadlar</small>
+          <p class="muted">Orzularingiz uchun jamg'aring. Bu mablag'lar oylik byujetdan alohida hisoblanadi.</p>
+        </div>
+        <button type="button">+ Yangi maqsad</button>
+      </div>
+
+      <div class="card row">
+        <div><small>Jami maqsad summasi</small><strong>12 000 000 so'm</strong></div>
+        <div><small>Jami jamg'arilgan</small><strong>3 875 000 so'm</strong></div>
+        <div><small>Jami qolgan</small><strong>8 125 000 so'm</strong></div>
+        <div>
+          <small>Umumiy natija: <strong>32%</strong></small>
+          <progress value="32" max="100" aria-label="Umumiy natija">32%</progress>
+        </div>
+      </div>
+
+      <div class="row goals-title">
+        <h3>Mening maqsadlarim</h3>
+        <small>3 ta faol maqsad</small>
+      </div>
+
+      <div class="columns">
+        <article class="card">
+          <div class="row"><h3>Yangi telefon</h3><small class="green">Jarayonda</small></div>
+          <small>Jamg'arilgan</small>
+          <p class="saved">1 575 000 so'm</p>
+          <p>Maqsad summasi: <strong>3 500 000 so'm</strong></p>
+          <p>Qolgan: <strong>1 925 000 so'm</strong></p>
+          <progress value="45" max="100" aria-label="Telefon uchun jamg‘arma">45%</progress>
+          <small>Maqsadga erishish: 45%</small>
+          <div class="row actions">
+            <button class="light" type="button">+ Mablag' qo'shish</button>
+            <button class="text-button" type="button">Tahrirlash</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="row"><h3>Uy uchun mablag'</h3><small class="green">Jarayonda</small></div>
+          <small>Jamg'arilgan</small>
+          <p class="saved">1 800 000 so'm</p>
+          <p>Maqsad summasi: <strong>6 000 000 so'm</strong></p>
+          <p>Qolgan: <strong>4 200 000 so'm</strong></p>
+          <progress value="30" max="100" aria-label="Uy uchun jamg‘arma">30%</progress>
+          <small>Maqsadga erishish: 30%</small>
+          <div class="row actions">
+            <button class="light" type="button">+ Mablag' qo'shish</button>
+            <button class="text-button" type="button">Tahrirlash</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="row"><h3>Sayohat</h3><small class="green">Jarayonda</small></div>
+          <small>Jamg'arilgan</small>
+          <p class="saved">500 000 so'm</p>
+          <p>Maqsad summasi: <strong>2 500 000 so'm</strong></p>
+          <p>Qolgan: <strong>2 000 000 so'm</strong></p>
+          <progress value="20" max="100" aria-label="Sayohat uchun jamg‘arma">20%</progress>
+          <small>Maqsadga erishish: 20%</small>
+          <div class="row actions">
+            <button class="light" type="button">+ Mablag' qo'shish</button>
+            <button class="text-button" type="button">Tahrirlash</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container row">
+      <strong>Hamyon</strong>
+      <span>© 2026 Hamyon · Shaxsiy moliyangiz, aniq rejalaringiz.</span>
+      <span>Aloqa · Maxfiylik · GitHub</span>
+    </div>
+  </footer>
+
+</body>
+</html>
